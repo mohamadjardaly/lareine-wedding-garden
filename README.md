@@ -1,4 +1,4 @@
-# La Reine Wedding Garden — modern bilingual preview
+# La Reine Wedding Garden — modern English preview
 
 ## Local preview
 
@@ -13,7 +13,7 @@ Open `http://localhost:8000/` and `http://localhost:8000/social.html`. The galle
 ## Implementation
 
 - Plain HTML, CSS, and vanilla JavaScript.
-- English and Arabic content with RTL Arabic section and language switch.
+- English-first content for this review branch; Arabic is temporarily removed and can be restored from the prior mainline build.
 - Local PhotoSwipe 5.4.4 assets in `assets/photoswipe/` with its license notice.
 - Local photos from the supplied brief; confirm publication rights and credits before launch.
 - `assets/logo-transparent.png` is a cleaned transparent export of the original artwork from the public Instagram profile image; `assets/logo-instagram.jpg` is retained as the source reference. Confirm logo usage and replace with an official high-resolution transparent SVG/PNG if provided.
@@ -43,4 +43,4 @@ Open `http://localhost:8000/` and `http://localhost:8000/social.html`. The galle
 
 ## Testing report
 
-Static checks cover both HTML pages, local assets, RTL markers, exact external link destinations, URL-decoded WhatsApp drafts, PhotoSwipe import paths, and QR SVG/XML structure. The local HTTP server should be used for testing module loading. A browser screenshot pass and Lighthouse mobile audit still need to be run in an environment with browser automation and Lighthouse available; no deployment or venue contact was performed.
+Static checks cover both HTML pages, local assets, exact external link destinations, URL-decoded WhatsApp drafts, PhotoSwipe import paths, QR SVG/XML structure, and the temporary English-only state. The local HTTP server should be used for testing module loading. A browser screenshot pass and Lighthouse mobile audit still need to be run in an environment with browser automation and Lighthouse available; no deployment or venue contact was performed.
