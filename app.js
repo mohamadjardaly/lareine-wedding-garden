@@ -48,6 +48,12 @@
     const observer = new IntersectionObserver((entries, obs) => entries.forEach((entry) => { if (entry.isIntersecting) { entry.target.classList.add('is-visible'); obs.unobserve(entry.target); } }), { threshold: .12 });
     elements.forEach((element) => observer.observe(element));
   }
+  function bindHeroMotion() {
+    const hero = document.querySelector('.hero');
+    if (!hero) return;
+    if (reducedMotion) { hero.classList.add('is-ready'); return; }
+    requestAnimationFrame(() => hero.classList.add('is-ready'));
+  }
   async function bindLightbox() {
     const gallery = document.querySelector('[data-gallery]');
     if (!gallery) return;
@@ -60,5 +66,5 @@
       lightbox.init();
     } catch (error) { console.warn('PhotoSwipe could not initialize; gallery links remain usable.', error); }
   }
-  renderGallery(); bindLanguage(); bindDrafts(); bindMotion(); bindLightbox();
+  renderGallery(); bindLanguage(); bindDrafts(); bindMotion(); bindHeroMotion(); bindLightbox();
 })();

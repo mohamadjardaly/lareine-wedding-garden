@@ -16,7 +16,7 @@ Open `http://localhost:8000/` and `http://localhost:8000/social.html`. The galle
 - English and Arabic content with RTL Arabic section and language switch.
 - Local PhotoSwipe 5.4.4 assets in `assets/photoswipe/` with its license notice.
 - Local photos from the supplied brief; confirm publication rights and credits before launch.
-- `assets/logo-instagram.jpg` is the public profile image retrieved from the venue Instagram page; confirm logo usage and replace with an official high-resolution logo if provided.
+- `assets/logo-transparent.png` is a cleaned transparent export of the original artwork from the public Instagram profile image; `assets/logo-instagram.jpg` is retained as the source reference. Confirm logo usage and replace with an official high-resolution transparent SVG/PNG if provided.
 - Mobile sticky actions for “Ask about your date” and Directions.
 - WhatsApp drafts are editable and never sent automatically.
 - `assets/site-config.js` is the single editable source for venue links and gallery metadata.
