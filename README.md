@@ -20,6 +20,7 @@ Open `http://localhost:8000/` and `http://localhost:8000/social.html`. The galle
 - Mobile sticky actions for “Ask about your date” and Directions.
 - WhatsApp drafts are editable and never sent automatically.
 - `assets/site-config.js` is the single editable source for venue links and gallery metadata.
+- `A Wedding at La Reine` is a locally rendered sequence using distinct supplied stills for Ceremony, Dinner, and Night Celebration; it does not claim a matched-angle transformation.
 - The three SVG QR codes are local assets for Instagram, Google Maps, and direct WhatsApp. No website QR is included because no public website URL is known.
 
 ## Owner-confirmation checklist
@@ -43,4 +44,4 @@ Open `http://localhost:8000/` and `http://localhost:8000/social.html`. The galle
 
 ## Testing report
 
-Static checks cover both HTML pages, local assets, RTL markers, exact external link destinations, URL-decoded WhatsApp drafts, PhotoSwipe import paths, and QR SVG/XML structure. The local HTTP server should be used for testing module loading. A browser screenshot pass and Lighthouse mobile audit still need to be run in an environment with browser automation and Lighthouse available; no deployment or venue contact was performed.
+Static checks cover both HTML pages, local assets, RTL markers, exact external link destinations, URL-decoded WhatsApp drafts, PhotoSwipe import paths, QR SVG/XML structure, and the three-scene sequence hooks. The local HTTP server should be used for testing module loading. Browser screenshot/recording capture and Lighthouse mobile audit still need to be run in an environment with browser automation and Lighthouse available; no deployment or venue contact was performed.
